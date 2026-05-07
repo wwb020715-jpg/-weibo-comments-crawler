@@ -1,0 +1,9 @@
+# Byte-compiled / cache
+__pycache__/
+
+# Output and data
+output/
+logs/
+data/
+
+.env
